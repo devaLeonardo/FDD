@@ -1,0 +1,11 @@
+el de 8 salidas tiene 3 bits de selección ENTREGADO
+D=1 //señal que se manda
+S=101 //la salida que se enciende
+Y(5)=00010000 //vector salida
+
+
+
+el de 4 salidas tiene 2 bits de selección
+D=1 //señal que se manda
+S=01 //la salida que se enciende
+Y(5)=0001//vector salida
